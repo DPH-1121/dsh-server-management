@@ -1,0 +1,6 @@
+{
+  "servers": [
+    { "id": "lab", "host": "192.0.2.10", "user": "ops" },
+    { "id": "edge", "host": "edge.example.com", "port": 2222, "user": "monitor", "identityFile": "~/.ssh/edge_ed25519" }
+  ]
+}

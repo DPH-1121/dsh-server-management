@@ -1,0 +1,17 @@
+{
+  "name": "dsh-server-management",
+  "version": "0.1.0",
+  "description": "Read-only SSH health checks for your own server inventory in DeepSeek Harness",
+  "type": "module",
+  "main": "./src/index.js",
+  "files": ["src/", "cordis.patch.yml", "servers.example.json"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DPH-1121/dsh-server-management.git"
+  },
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": ">=0.2.2-rc.5 <0.2.3"
+  },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

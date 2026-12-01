@@ -1,0 +1,3 @@
+- insert:
+    - id: server-management
+      name: dsh-server-management
